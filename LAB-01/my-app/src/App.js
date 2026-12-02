@@ -1,49 +1,23 @@
-import "./App.css";
-import { useState } from "react";
+import logo from './logo.svg';
+import './App.css';
 
 function App() {
-  const [darkMode, setDarkMode] = useState(false);
-
   return (
-    <div className={darkMode ? "app dark" : "app"}>
-      <nav className="navbar">
-        <h2>My React Web App</h2>
-
-        <button onClick={() => setDarkMode(!darkMode)}>
-          {darkMode ? "☀ Light" : "🌙 Dark"}
-        </button>
-      </nav>
-
-      <div className="hero">
-        <h1>Welcome to My Website</h1>
+    <div className="App">
+      <header className="App-header">
+        <img src={logo} className="App-logo" alt="logo" />
         <p>
-          A simple responsive web page built using React, HTML and CSS.
+          Edit <code>src/App.js</code> and save to reload.
         </p>
-
-        <button
-          onClick={() => alert("Thanks for clicking!")}
-          className="btn"
+        <a
+          className="App-link"
+          href="https://reactjs.org"
+          target="_blank"
+          rel="noopener noreferrer"
         >
-          Click Me
-        </button>
-      </div>
-
-      <div className="cards">
-        <div className="card">
-          <h3>HTML</h3>
-          <p>Structure of a webpage.</p>
-        </div>
-
-        <div className="card">
-          <h3>CSS</h3>
-          <p>Responsive and modern layouts.</p>
-        </div>
-
-        <div className="card">
-          <h3>React</h3>
-          <p>Create interactive user interfaces.</p>
-        </div>
-      </div>
+          Learn React
+        </a>
+      </header>
     </div>
   );
 }
